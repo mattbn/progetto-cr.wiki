@@ -5,7 +5,7 @@
 	
 	1.2. \- [Tensorflow 2](1.-Introduzione#12---tensorflow-2)
 	
-	1.3. \- [Google Colab](1.-Introduzione#11---google-colab)
+	1.3. \- [Google Colab](1.-Introduzione#13---google-colab)
 ---
 2. \- [Unità di calcolo](2.-Unità-di-calcolo)
 
